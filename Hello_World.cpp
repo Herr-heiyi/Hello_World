@@ -1,5 +1,5 @@
-﻿#include <iostream>
-
+//PPP3 Exercises 1.[2]
+#include <iostream>
 int main()
 {
     std::wcout << L"房屋的布局：一楼大门正对着上楼的有扶手的楼梯，一楼摆满了餐桌；"

@@ -11,7 +11,7 @@
         //greeting
 
         cout << "\t" << "How are you? I'm fine. I miss you so much! "
-                 << "Both of our friends and I miss you badly,we're looking forward to your letters.";                      
+             << "Both of our friends and I miss you badly,we're looking forward to your letters.";                      
         //first paragraph
 
         cout << "\t(Enter the name of another friend)：";
